@@ -1,0 +1,5 @@
+{
+  "name": "AI Content Creator Agent",
+  "description": "A Kaggle-friendly capstone starter for a Content Creator Agent. Generate various types of content using AI, configure parameters, and download your work as a submission-ready ZIP file.",
+  "requestFramePermissions": []
+}
